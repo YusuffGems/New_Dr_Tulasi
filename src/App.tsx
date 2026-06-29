@@ -5,8 +5,10 @@ import { Services } from "./components/sections/Services";
 import { Programs } from "./components/sections/Programs";
 import { Testimonials } from "./components/sections/Testimonials";
 import { CallToAction } from "./components/sections/CallToAction";
-
+import { BookingSection } from "./components/sections/BookingForm";
 import { FloatingDesktopCtas } from "./components/FloatingWhatsApp";
+
+
 
 
 export default function App() {
@@ -33,15 +35,19 @@ export default function App() {
       <section id="testimonials">
         <Testimonials />
       </section>
+       {/* Booking Section - Appears Below Footer */}
+      <BookingSection />
       
       <section id="cta">
         <CallToAction />
       </section>
 
+     
+
       {/* Floating Buttons & Booking Form */}
       
       <FloatingDesktopCtas/>
-     
+      
     </div>
   );
 }

@@ -1,3 +1,4 @@
+
 export function About() {
   return (
     <section id="about" className="py-20 px-4 bg-white">
@@ -6,7 +7,7 @@ export function About() {
         
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="bg-sage/10 h-96 rounded-2xl flex items-center justify-center text-gray-400">
-            [Profile Image]
+            [profileImage]
           </div>
           
           <div>

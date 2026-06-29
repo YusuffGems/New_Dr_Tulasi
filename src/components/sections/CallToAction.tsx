@@ -30,6 +30,30 @@ export function CallToAction() {
             <p className="font-semibold">tulasi.m.shetty@gmail.com</p>
           </div>
         </div>
+
+        {/* Credits Line */}
+        <div className="mt-8 pt-6 border-t border-white/30">
+          <p className="text-sm opacity-80">
+            Crafted and developed by{" "}
+            <a 
+              href="https://www.yusuffux.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="font-semibold hover:text-white transition"
+            >
+              Yusuffgems
+            </a>
+            {" "} →{" "}
+            <a 
+              href="https://www.yusuffux.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="font-semibold hover:text-white transition"
+            >
+              www.yusuffux.com
+            </a>
+          </p>
+        </div>
       </div>
     </section>
   );
